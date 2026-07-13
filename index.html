@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FocusFlow | Your tasks, calendar, & focus. Together.</title>
+  <meta name="description" content="FocusFlow is the connected workspace where tasks, timeblocks, and focus timers live side-by-side. Clean, minimal, and beautifully simple.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress-bar" aria-hidden="true"></div>
+
+  <!-- Floating Sticky Notion-style Navbar -->
+  <header class="navbar-header">
+    <div class="container navbar-container">
+      <a href="#hero" class="logo" aria-label="FocusFlow Home">
+        <div class="notion-logo-box">F</div>
+        <span>Focus<span class="logo-accent">Flow</span></span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#features" class="nav-link">Product</a>
+        <a href="#showcase" class="nav-link">Showcase</a>
+        <a href="#demo" class="nav-link">Playground</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#testimonials" class="nav-link">Reviews</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#pricing" class="btn-text">Log In</a>
+        <a href="#contact" class="btn btn-primary btn-sm">Get FocusFlow free</a>
+      </div>
+
+      <!-- Hamburger toggle menu for mobile -->
+      <button class="mobile-hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-overlay">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer Overlay Menu -->
+    <nav id="mobile-nav-overlay" class="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+      <a href="#features" class="mobile-drawer-link">Product</a>
+      <a href="#showcase" class="mobile-drawer-link">Showcase</a>
+      <a href="#demo" class="mobile-drawer-link">Playground</a>
+      <a href="#pricing" class="mobile-drawer-link">Pricing</a>
+      <a href="#testimonials" class="mobile-drawer-link">Reviews</a>
+      <a href="#faq" class="mobile-drawer-link">FAQ</a>
+      <a href="#contact" class="mobile-drawer-link">Contact</a>
+      <div class="mobile-drawer-actions">
+        <a href="#pricing" class="btn btn-outline btn-sm" style="width: 100%; justify-content: center;">Log In</a>
+        <a href="#contact" class="btn btn-primary btn-sm" style="width: 100%; justify-content: center; margin-top: 0.5rem;">Get FocusFlow free</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section (Notion Inspired) -->
+    <section id="hero" class="hero-section" aria-label="FocusFlow Hero">
+      <div class="container hero-content-center">
+        <!-- Hero Header Text -->
+        <div class="hero-header-text reveal">
+          <div class="hero-badge">
+            <span class="badge-icon">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display: block;">
+                <path d="M4.5 16.5c-1.5 1.25-2.5 3.5-2.5 3.5s2.25-1 3.5-2.5M12 2C6.5 2 2 6.5 2 12c0 2 1 3.5 2 4.5L12 8l-4.5 8.5c1 1 2.5 2 4.5 2 5.5 0 10-4.5 10-10C22 6.5 17.5 2 12 2z"></path>
+              </svg>
+            </span>
+            <span class="badge-text">FocusFlow 2.0 is live</span>
+          </div>
+          <h1>Your tasks, calendar, &amp; focus.<br><span class="hero-highlight">Together.</span></h1>
+          <p class="hero-subtitle">FocusFlow is the connected workspace where tasks, timeblocks, and focus timers live side-by-side. Clean, minimal, and completely custom-built to support your deep work.</p>
+          
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">Get FocusFlow free</a>
+            <a href="#demo" class="btn btn-outline">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polygon points="10 8 16 12 10 16 10 8"></polygon>
+              </svg>
+              Try Live Playground
+            </a>
+          </div>
+
+          <!-- Trust Indicators -->
+          <div class="hero-trust">
+            <div class="trust-avatars">
+              <span class="avatar-ring"><span class="avatar-init" style="background-color: #EF4444;">AN</span></span>
+              <span class="avatar-ring"><span class="avatar-init" style="background-color: #3B82F6;">PI</span></span>
+              <span class="avatar-ring"><span class="avatar-init" style="background-color: #10B981;">KV</span></span>
+              <span class="avatar-ring"><span class="avatar-init" style="background-color: #F59E0B;">SR</span></span>
+            </div>
+            <div class="trust-info">
+              <div class="rating-stars">★★★★★ <span class="rating-val">4.9/5</span></div>
+              <p class="trust-desc">Trusted by 50,000+ creators and students</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Large High-Fidelity Mock Notion Workspace Editor -->
+        <div class="hero-mockup-container reveal" style="transition-delay: 0.15s;">
+          <div class="notion-workspace" aria-label="FocusFlow Notion Workspace UI Mockup">
+            <!-- Left Sidebar Navigation -->
+            <aside class="notion-sidebar">
+              <div class="sidebar-header-user">
+                <div class="sidebar-avatar">F</div>
+                <span class="sidebar-user-name">Ryan's Workspace</span>
+                <svg class="chevron-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              </div>
+              <div class="sidebar-search">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <span>Quick Search</span>
+                <span class="search-shortcut">⌘K</span>
+              </div>
+              
+              <div class="sidebar-section-title">Favorites</div>
+              <nav class="sidebar-nav">
+                <a href="#demo" class="sidebar-link active">
+                  <span class="link-emoji">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                      <polyline points="14 2 14 8 20 8"></polyline>
+                      <line x1="16" y1="13" x2="8" y2="13"></line>
+                      <line x1="16" y1="17" x2="8" y2="17"></line>
+                    </svg>
+                  </span>
+                  <span class="link-text">Daily Checklist</span>
+                </a>
+                <a href="#showcase" class="sidebar-link">
+                  <span class="link-emoji">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                  </span>
+                  <span class="link-text">Focus Space</span>
+                </a>
+                <a href="#showcase" class="sidebar-link">
+                  <span class="link-emoji">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                      <line x1="16" y1="2" x2="16" y2="6"></line>
+                      <line x1="8" y1="2" x2="8" y2="6"></line>
+                      <line x1="3" y1="10" x2="21" y2="10"></line>
+                    </svg>
+                  </span>
+                  <span class="link-text">Study Calendar</span>
+                </a>
+                <a href="#showcase" class="sidebar-link">
+                  <span class="link-emoji">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="20" x2="18" y2="10"></line>
+                      <line x1="12" y1="20" x2="12" y2="4"></line>
+                      <line x1="6" y1="20" x2="6" y2="14"></line>
+                    </svg>
+                  </span>
+                  <span class="link-text">Focus Analytics</span>
+                </a>
+              </nav>
+
+              <div class="sidebar-section-title" style="margin-top: 1.5rem;">Private</div>
+              <nav class="sidebar-nav">
+                <a href="#hero" class="sidebar-link">
+                  <span class="link-emoji">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                      <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                    </svg>
+                  </span>
+                  <span class="link-text">Getting Started</span>
+                </a>
+                <a href="#features" class="sidebar-link">
+                  <span class="link-emoji">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4.5 16.5c-1.5 1.25-2.5 3.5-2.5 3.5s2.25-1 3.5-2.5M12 2C6.5 2 2 6.5 2 12c0 2 1 3.5 2 4.5L12 8l-4.5 8.5c1 1 2.5 2 4.5 2 5.5 0 10-4.5 10-10C22 6.5 17.5 2 12 2z"></path>
+                    </svg>
+                  </span>
+                  <span class="link-text">Semester Goals</span>
+                </a>
+              </nav>
+            </aside>
+
+            <!-- Workspace Editor Pane -->
+            <div class="notion-editor">
+              <!-- Editor Top bar breadcrumbs -->
+              <header class="editor-top-bar">
+                <div class="breadcrumbs">
+                  <span class="bc-item">Workspace</span>
+                  <span class="bc-divider">/</span>
+                  <span class="bc-item active">Daily Checklist</span>
+                </div>
+                <div class="editor-actions">
+                  <span class="action-btn">Share</span>
+                  <span class="action-btn">Favorite</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                </div>
+              </header>
+
+              <!-- Editor Page Content -->
+              <div class="editor-page-area">
+                <!-- Page Cover -->
+                <div class="page-cover"></div>
+                
+                <!-- Page Header Elements -->
+                <div class="page-header-block">
+                  <div class="page-emoji-picker">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                      <polyline points="14 2 14 8 20 8"></polyline>
+                      <line x1="16" y1="13" x2="8" y2="13"></line>
+                      <line x1="16" y1="17" x2="8" y2="17"></line>
+                    </svg>
+                  </div>
+                  <h2 class="page-editable-title">Daily Checklist</h2>
+                </div>
+
+                <!-- Notion Block-Based Editor Area -->
+                <div class="page-blocks-area">
+                  <div class="editor-block text-block">
+                    <div class="block-controls"><span class="ctrl-add">+</span><span class="ctrl-drag">⠿</span></div>
+                    <p class="block-content">FocusFlow is a block-based productivity tool where timers and tasks live side-by-side inside your documents. Type <code>/pomodoro</code> to start a focus timer block anywhere.</p>
+                  </div>
+
+                  <div class="editor-block heading-block">
+                    <div class="block-controls"><span class="ctrl-add">+</span><span class="ctrl-drag">⠿</span></div>
+                    <h3>
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 0.35rem; display: inline-block; vertical-align: -2px;">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="9" y1="9" x2="15" y2="9"></line>
+                        <line x1="9" y1="13" x2="15" y2="13"></line>
+                        <line x1="9" y1="17" x2="15" y2="17"></line>
+                      </svg>
+                      Daily Action Items
+                    </h3>
+                  </div>
+
+                  <!-- Tasks Checklist Blocks -->
+                  <div class="editor-block checklist-block app-tasks-card">
+                    <div class="block-controls"><span class="ctrl-add">+</span><span class="ctrl-drag">⠿</span></div>
+                    <div class="block-content app-task-item" role="checkbox" aria-checked="false" tabindex="0">
+                      <div class="app-task-checkbox"></div>
+                      <span class="app-task-name">Read Database Chapter 4</span>
+                    </div>
+                  </div>
+                  
+                  <div class="editor-block checklist-block app-tasks-card">
+                    <div class="block-controls"><span class="ctrl-add">+</span><span class="ctrl-drag">⠿</span></div>
+                    <div class="block-content app-task-item" role="checkbox" aria-checked="true" tabindex="0">
+                      <div class="app-task-checkbox checked"></div>
+                      <span class="app-task-name checked">Submit Portfolio Design HTML</span>
+                    </div>
+                  </div>
+                  
+                  <div class="editor-block checklist-block app-tasks-card">
+                    <div class="block-controls"><span class="ctrl-add">+</span><span class="ctrl-drag">⠿</span></div>
+                    <div class="block-content app-task-item" role="checkbox" aria-checked="false" tabindex="0">
+                      <div class="app-task-checkbox"></div>
+                      <span class="app-task-name">Review SQL Query Join exercises</span>
+                    </div>
+                  </div>
+
+                  <div class="editor-block checklist-block app-tasks-card">
+                    <div class="block-controls"><span class="ctrl-add">+</span><span class="ctrl-drag">⠿</span></div>
+                    <div class="block-content app-task-item" role="checkbox" aria-checked="false" tabindex="0">
+                      <div class="app-task-checkbox"></div>
+                      <span class="app-task-name">Study Masala Dosa Recipe SVG code</span>
+                    </div>
+                  </div>
+
+                  <div class="editor-block heading-block">
+                    <div class="block-controls"><span class="ctrl-add">+</span><span class="ctrl-drag">⠿</span></div>
+                    <h3>
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 0.35rem; display: inline-block; vertical-align: -2px;">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                      </svg>
+                      Active Pomodoro Clock
+                    </h3>
+                  </div>
+
+                  <!-- Pomodoro Widget Block -->
+                  <div class="editor-block timer-block app-timer-card">
+                    <div class="block-controls"><span class="ctrl-add">+</span><span class="ctrl-drag">⠿</span></div>
+                    <div class="block-content inline-timer-widget">
+                      <div class="inline-timer-circle">
+                        <svg class="progress-ring-svg" width="70" height="70">
+                          <circle class="progress-ring-bg" stroke="#E5E7EB" stroke-width="4.5" fill="transparent" r="30" cx="35" cy="35"/>
+                          <circle class="progress-ring-circle timer-progress-ring-circle" stroke="#000000" stroke-width="4.5" fill="transparent" r="30" cx="35" cy="35" stroke-dasharray="188.4" stroke-dashoffset="0"/>
+                        </svg>
+                        <div class="app-timer-clock">25:00</div>
+                      </div>
+                      <div class="inline-timer-info">
+                        <span class="timer-status"><span class="pulse-dot" style="margin-right: 0.25rem;"></span>Study Session Active</span>
+                        <span class="app-timer-label">Pomodoro Focus Timer</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Trusted By Monochrome Logos -->
+    <section class="trusted-by-section">
+      <div class="container reveal">
+        <p class="trusted-title text-center">TRUSTED BY TEAMS AT LEADING STARTUPS</p>
+        <div class="trusted-logos">
+          <div class="company-logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            <span>Nova Labs</span>
+          </div>
+          <div class="company-logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+            <span>PixelWorks</span>
+          </div>
+          <div class="company-logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 22 22 22 12 2"/></svg>
+            <span>CodeNest</span>
+          </div>
+          <div class="company-logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+            <span>Blue Orbit</span>
+          </div>
+          <div class="company-logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            <span>CloudSpark</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Features Section (6 Premium Notion-styled Cards) -->
+    <section id="features" class="section-padding features-section" aria-labelledby="features-title">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-pill">PRODUCT DETAILS</span>
+          <h2 id="features-title" class="section-title">Every tool you need. Together.</h2>
+          <p class="section-subtitle">FocusFlow wraps everything you need into one clean workspace. Structure, focus, and audit your time without context switching.</p>
+        </div>
+        
+        <div class="features-grid reveal-stagger">
+          <!-- Card 1: Task Planning -->
+          <article class="feature-card">
+            <div class="feature-icon-bg">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
+                <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+                <path d="M9 12l2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3>Smart Task Planning</h3>
+            <p>Structure your projects, group related tasks, and set dynamic priorities. Stay organized inside clean document blocks.</p>
+            <div class="feature-illustration">
+              <div class="micro-checklist">
+                <div class="micro-item"><span class="check-box checked">✓</span><span class="item-text line-through">Outline syllabus</span></div>
+                <div class="micro-item"><span class="check-box"></span><span class="item-text">Draft presentation outline</span></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Pomodoro Focus -->
+          <article class="feature-card">
+            <div class="feature-icon-bg">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="13" r="8"></circle>
+                <path d="M12 5V1M12 9v4l2.5 2.5M10 2h4"></path>
+              </svg>
+            </div>
+            <h3>Pomodoro Focus Timers</h3>
+            <p>Study in customizable intervals with clean ticking timers. Lock out distractions and work in structured focus windows.</p>
+            <div class="feature-illustration">
+              <div class="micro-timer-box">
+                <div class="micro-timer-clock">25:00</div>
+                <div class="micro-progress"><div class="micro-progress-bar" style="width: 75%;"></div></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Smart Reminders -->
+          <article class="feature-card">
+            <div class="feature-icon-bg">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+              </svg>
+            </div>
+            <h3>Gentle Focus Reminders</h3>
+            <p>Gentle reminders nudging you to resume focus blocks, take healthy breaks, or review task backlogs automatically.</p>
+            <div class="feature-illustration">
+              <div class="micro-notification">
+                <span class="notif-dot"></span>
+                <span class="notif-text">Time for a 5-minute break!</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: Analytics -->
+          <article class="feature-card">
+            <div class="feature-icon-bg">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+            </div>
+            <h3>Habit &amp; Streak Analytics</h3>
+            <p>Measure daily productive blocks, track focus streaks, and inspect visual breakdowns showing which subjects get your energy.</p>
+            <div class="feature-illustration">
+              <div class="micro-chart">
+                <div class="m-bar" style="height: 40%;"></div>
+                <div class="m-bar" style="height: 90%;"></div>
+                <div class="m-bar" style="height: 60%;"></div>
+                <div class="m-bar" style="height: 75%;"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5: Cross Device -->
+          <article class="feature-card">
+            <div class="feature-icon-bg">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="12" height="11" rx="2"></rect>
+                <rect x="16" y="8" width="6" height="12" rx="2"></rect>
+                <line x1="2" y1="18" x2="22" y2="18"></line>
+                <line x1="8" y1="14" x2="8" y2="18"></line>
+              </svg>
+            </div>
+            <h3>Cross-Device Sync</h3>
+            <p>Take your focus spaces on the go. FocusFlow adapts fluidly to your phone, tablet, and desktop browser sizes.</p>
+            <div class="feature-illustration">
+              <div class="micro-devices">
+                <div class="dev-desktop"></div>
+                <div class="dev-mobile"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6: Cloud Backups -->
+          <article class="feature-card">
+            <div class="feature-icon-bg">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 16.24A5 5 0 0 0 18 7h-1.26A8 8 0 1 0 4 15.25"></path>
+                <path d="M12 13v9M9 16l3-3 3 3"></path>
+              </svg>
+            </div>
+            <h3>Instant Cloud Backups</h3>
+            <p>Real-time backups secure your workspaces and history logs. Access your setup anywhere instantly.</p>
+            <div class="feature-illustration">
+              <div class="micro-sync">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2.5"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+                <span>Synced</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Product Showcase (Interactive Notion-style Tabs Switcher) -->
+    <section id="showcase" class="showcase-section" aria-label="Product Showcase">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-pill">VISUAL TOUR</span>
+          <h2 class="section-title">See how FocusFlow works</h2>
+          <p class="section-subtitle">Click the tabs below to preview the primary focus blocks inside the document editor.</p>
+        </div>
+
+        <!-- Notion-style Tab Switchers -->
+        <div class="showcase-tabs-container reveal" role="tablist" aria-label="Product Showcase Tabs">
+          <button class="showcase-tab-btn active" role="tab" aria-selected="true" aria-controls="panel-tasks" id="tab-tasks" data-tab="tasks">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="9" y1="9" x2="15" y2="9"></line>
+              <line x1="9" y1="13" x2="15" y2="13"></line>
+              <line x1="9" y1="17" x2="15" y2="17"></line>
+            </svg>
+            Tasks Board
+          </button>
+          <button class="showcase-tab-btn" role="tab" aria-selected="false" aria-controls="panel-timer" id="tab-timer" data-tab="timer" tabindex="-1">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            Focus Timer
+          </button>
+          <button class="showcase-tab-btn" role="tab" aria-selected="false" aria-controls="panel-calendar" id="tab-calendar" data-tab="calendar" tabindex="-1">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            Timeblocker
+          </button>
+          <button class="showcase-tab-btn" role="tab" aria-selected="false" aria-controls="panel-insights" id="tab-insights" data-tab="insights" tabindex="-1">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+            Insights
+          </button>
+        </div>
+
+        <!-- Showcase Panels -->
+        <div class="showcase-panels-wrapper reveal">
+          <!-- Panel 1: Tasks -->
+          <div class="showcase-tab-panel active" role="tabpanel" id="panel-tasks" aria-labelledby="tab-tasks" data-panel="tasks">
+            <div class="panel-grid">
+              <div class="panel-info">
+                <h3>Block-based task management</h3>
+                <p>Add tasks directly inside your pages. Drag them, prioritize them, and cross them off. Your checklists stay contextually linked with your study notes.</p>
+                <ul class="benefit-list">
+                  <li><span class="benefit-check">✓</span> Custom todo checkboxes</li>
+                  <li><span class="benefit-check">✓</span> Slash command block creation</li>
+                  <li><span class="benefit-check">✓</span> Drag-and-drop structural handles</li>
+                </ul>
+              </div>
+              <div class="panel-visual">
+                <div class="mockup-browser">
+                  <div class="browser-header">
+                    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                    <div class="browser-address">focusflow.app/workspace/tasks</div>
+                  </div>
+                  <div class="browser-content p-6 flex-col gap-4">
+                    <div class="app-task-item"><div class="app-task-checkbox checked"></div><span class="app-task-name checked">Finish CS essay outline</span></div>
+                    <div class="app-task-item"><div class="app-task-checkbox"></div><span class="app-task-name">Review math module 3</span></div>
+                    <div class="app-task-item"><div class="app-task-checkbox"></div><span class="app-task-name">Set up database repository</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 2: Timer -->
+          <div class="showcase-tab-panel" role="tabpanel" id="panel-timer" aria-labelledby="tab-timer" data-panel="timer">
+            <div class="panel-grid">
+              <div class="panel-info">
+                <h3>Inline Pomodoro Blocks</h3>
+                <p>Run timers directly alongside your syllabus notes. Customize intervals, select soft ambient sounds, and track sessions without opening another app.</p>
+                <ul class="benefit-list">
+                  <li><span class="benefit-check">✓</span> Full play, pause, and reset controls</li>
+                  <li><span class="benefit-check">✓</span> Circular visual progress rings</li>
+                  <li><span class="benefit-check">✓</span> Session history log blocks</li>
+                </ul>
+              </div>
+              <div class="panel-visual">
+                <div class="mockup-browser">
+                  <div class="browser-header">
+                    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                    <div class="browser-address">focusflow.app/workspace/timer</div>
+                  </div>
+                  <div class="browser-content p-6 flex justify-center items-center">
+                    <div class="mini-timer-widget">
+                      <div class="mini-circular-progress">
+                        <svg width="80" height="80">
+                          <circle stroke="rgba(0, 0, 0, 0.05)" stroke-width="4.5" fill="transparent" r="34" cx="40" cy="40"/>
+                          <circle stroke="#000000" stroke-width="4.5" fill="transparent" r="34" cx="40" cy="40" stroke-dasharray="213.6" stroke-dashoffset="53.4"/>
+                        </svg>
+                        <span class="mini-timer-time">18:45</span>
+                      </div>
+                      <span class="mini-timer-tag">Work Session</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 3: Calendar -->
+          <div class="showcase-tab-panel" role="tabpanel" id="panel-calendar" aria-labelledby="tab-calendar" data-panel="calendar">
+            <div class="panel-grid">
+              <div class="panel-info">
+                <h3>Timeblock Scheduler</h3>
+                <p>Drag tasks straight onto your calendar timeline. Reserve specific hours for deep study blocks, shielding your calendar from distractions.</p>
+                <ul class="benefit-list">
+                  <li><span class="benefit-check">✓</span> Color-code different study targets</li>
+                  <li><span class="benefit-check">✓</span> Overlap protection triggers</li>
+                  <li><span class="benefit-check">✓</span> Calendar exports to Apple/Google</li>
+                </ul>
+              </div>
+              <div class="panel-visual">
+                <div class="mockup-browser">
+                  <div class="browser-header">
+                    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                    <div class="browser-address">focusflow.app/workspace/calendar</div>
+                  </div>
+                  <div class="browser-content p-4">
+                    <div class="showcase-calendar" style="width:100%;">
+                      <div class="calendar-header-row">
+                        <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span>
+                      </div>
+                      <div class="calendar-grid-row">
+                        <div class="grid-cell"><span class="event bg-indigo-light">Deep Work</span></div>
+                        <div class="grid-cell"></div>
+                        <div class="grid-cell"><span class="event bg-green-light">CS Study</span></div>
+                        <div class="grid-cell"></div>
+                        <div class="grid-cell"><span class="event bg-indigo-light">Code Review</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 4: Insights -->
+          <div class="showcase-tab-panel" role="tabpanel" id="panel-insights" aria-labelledby="tab-insights" data-panel="insights">
+            <div class="panel-grid">
+              <div class="panel-info">
+                <h3>Visual habit logs</h3>
+                <p>Inspect detailed breakdowns showing focus trends, completed tasks, and streak statuses. Build self-reinforcing academic habits.</p>
+                <ul class="benefit-list">
+                  <li><span class="benefit-check">✓</span> Daily study streak counters</li>
+                  <li><span class="benefit-check">✓</span> Subject time allocations</li>
+                  <li><span class="benefit-check">✓</span> Weekly focus summaries</li>
+                </ul>
+              </div>
+              <div class="panel-visual">
+                <div class="mockup-browser">
+                  <div class="browser-header">
+                    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                    <div class="browser-address">focusflow.app/workspace/insights</div>
+                  </div>
+                  <div class="browser-content p-4 flex-col justify-center gap-4">
+                    <div class="chart-legend">
+                      <span class="legend-item"><span class="dot-legend bg-indigo"></span>CS Work</span>
+                      <span class="legend-item"><span class="dot-legend bg-green"></span>Mathematics</span>
+                    </div>
+                    <div class="svg-chart-mock">
+                      <svg width="100%" height="80" viewBox="0 0 200 80" preserveAspectRatio="none">
+                        <rect x="10" y="40" width="16" height="40" rx="3" fill="#E5E7EB" />
+                        <rect x="10" y="55" width="16" height="25" rx="3" fill="#000000" />
+                        <rect x="40" y="20" width="16" height="60" rx="3" fill="#E5E7EB" />
+                        <rect x="40" y="45" width="16" height="35" rx="3" fill="#000000" />
+                        <rect x="70" y="10" width="16" height="70" rx="3" fill="#E5E7EB" />
+                        <rect x="70" y="30" width="16" height="50" rx="3" fill="#10B981" />
+                        <rect x="100" y="35" width="16" height="45" rx="3" fill="#E5E7EB" />
+                        <rect x="100" y="50" width="16" height="30" rx="3" fill="#000000" />
+                        <rect x="130" y="25" width="16" height="55" rx="3" fill="#E5E7EB" />
+                        <rect x="130" y="35" width="16" height="45" rx="3" fill="#10B981" />
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Interactive Demo Section (Live Playground) -->
+    <section id="demo" class="section-padding demo-section" aria-labelledby="demo-title">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-pill">LIVE PLAYGROUND</span>
+          <h2 id="demo-title" class="section-title">Try FocusFlow in your browser</h2>
+          <p class="section-subtitle">Add study tasks, tick them off, and start the Pomodoro clock directly below. No registration required.</p>
+        </div>
+
+        <div class="demo-workspace reveal" style="transition-delay: 0.1s;">
+          <!-- Left side: Interactive Pomodoro Timer -->
+          <div class="demo-timer-card">
+            <div class="timer-card-header">
+              <div class="session-indicator">
+                <span class="pulse-dot"></span>
+                <span class="app-timer-status">Study Session Active</span>
+              </div>
+              <div class="timer-badge">PRO MODE</div>
+            </div>
+
+            <!-- Big Circular Timer display -->
+            <div class="timer-main">
+              <div class="timer-progress-container">
+                <svg class="demo-progress-svg" width="220" height="220" viewBox="0 0 220 220">
+                  <circle class="demo-progress-ring-bg" stroke="#E5E7EB" stroke-width="8" fill="transparent" r="98" cx="110" cy="110"/>
+                  <circle class="demo-progress-ring-circle timer-progress-ring-circle" stroke="#000000" stroke-width="10" stroke-linecap="round" fill="transparent" r="98" cx="110" cy="110" stroke-dasharray="615.75" stroke-dashoffset="0"/>
+                </svg>
+                <div class="timer-time-overlay">
+                  <span class="app-timer-clock">25:00</span>
+                  <span class="timer-sub">Focus Block</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Timer controls -->
+            <div class="timer-controls">
+              <button class="btn btn-primary timer-toggle-btn" aria-label="Pause timer">
+                <svg class="play-icon" style="display: none;" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                <svg class="pause-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+                <span class="btn-text-label">Pause</span>
+              </button>
+              <button class="btn btn-outline timer-reset-btn" aria-label="Reset timer">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+                <span>Reset</span>
+              </button>
+            </div>
+
+            <!-- Focus stats & Streak indicators -->
+            <div class="timer-stats-row">
+              <div class="t-stat">
+                <span class="t-stat-label">Daily Streak</span>
+                <span class="t-stat-value">5 days</span>
+              </div>
+              <div class="t-stat-divider"></div>
+              <div class="t-stat">
+                <span class="t-stat-label">Session Target</span>
+                <span class="t-stat-value">3 / 4 completed</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right side: Upgraded checklist with interactive additions -->
+          <div class="demo-tasks-card app-tasks-card">
+            <div class="tasks-card-header">
+              <h3>Today's Focus Tasks</h3>
+              <span class="tasks-count-badge">3 left</span>
+            </div>
+
+            <!-- Actual checklist container -->
+            <div class="tasks-checklist-container">
+              <div class="app-task-item" role="checkbox" aria-checked="false" tabindex="0">
+                <div class="app-task-checkbox"></div>
+                <span class="app-task-name">Read Database Chapter 4</span>
+              </div>
+              
+              <div class="app-task-item" role="checkbox" aria-checked="true" tabindex="0">
+                <div class="app-task-checkbox checked"></div>
+                <span class="app-task-name checked">Submit Portfolio Design HTML</span>
+              </div>
+              
+              <div class="app-task-item" role="checkbox" aria-checked="false" tabindex="0">
+                <div class="app-task-checkbox"></div>
+                <span class="app-task-name">Review SQL Query Join exercises</span>
+              </div>
+
+              <div class="app-task-item" role="checkbox" aria-checked="false" tabindex="0">
+                <div class="app-task-checkbox"></div>
+                <span class="app-task-name">Study Masala Dosa Recipe SVG code</span>
+              </div>
+            </div>
+
+            <!-- Task Adder Input Box -->
+            <div class="task-input-wrapper">
+              <input type="text" class="new-task-input" placeholder="Type a task and press Enter..." aria-label="Add new study task">
+              <button class="add-task-btn" aria-label="Add task Button">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Statistics Counter Section -->
+    <section class="stats-section">
+      <div class="container stats-grid reveal-stagger">
+        <div class="stat-card">
+          <div class="stat-number" data-target="50">0</div>
+          <p class="stat-label">Focus Sessions Daily</p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="120">0</div>
+          <p class="stat-label">Tasks Completed Monthly</p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="99.9">0</div>
+          <p class="stat-label">Uptime Percentage</p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="4.9">0</div>
+          <p class="stat-label">App Store User Rating</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Redesigned Testimonials (Reviews Carousel) -->
+    <section id="testimonials" class="testimonials-section section-padding" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-pill">TESTIMONIALS</span>
+          <h2 id="testimonials-title" class="section-title">Loved by students globally.</h2>
+          <p class="section-subtitle">Discover how top creators and academics structure their days to unlock creative freedom.</p>
+        </div>
+
+        <!-- Featured Carousel Card -->
+        <div class="testimonial-block-wrapper reveal">
+          <div class="testimonial-block" aria-live="polite">
+            <div class="rating-badge-row">
+              <div class="testi-stars">★★★★★</div>
+              <div class="verified-purchase">✓ VERIFIED STUDENT</div>
+            </div>
+            
+            <p class="testi-quote">"FocusFlow completely saved my semester. I used to get distracted every 10 minutes, but the study timers keep me in the zone."</p>
+            
+            <div class="testi-author-card">
+              <div class="testi-author-avatar">AN</div>
+              <div class="testi-author-info">
+                <span class="testi-author">Aarav Nair</span>
+                <span class="testi-author-meta">Computer Science, Stanford University</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carousel navigation indicators -->
+        <div class="carousel-dots reveal">
+          <button class="dot-btn active" data-index="0" aria-label="Show slide 1"></button>
+          <button class="dot-btn" data-index="1" aria-label="Show slide 2"></button>
+          <button class="dot-btn" data-index="2" aria-label="Show slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Pricing Grid (Notion Tiers: Free, Plus, Business) -->
+    <section id="pricing" class="section-padding pricing-section" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-pill">PRICING PLANS</span>
+          <h2 id="pricing-title" class="section-title">One workspace. Simple pricing.</h2>
+          <p class="section-subtitle">Get started for free or upgrade to support collaborative spaces and advanced charts.</p>
+
+          <!-- Toggle switch for Monthly vs Yearly billing -->
+          <div class="pricing-toggle-wrapper">
+            <span class="toggle-label monthly-label active">Monthly</span>
+            <button class="billing-toggle-btn" aria-label="Toggle billing frequency" aria-pressed="false" tabindex="0">
+              <span class="toggle-slider"></span>
+            </button>
+            <span class="toggle-label yearly-label">Yearly</span>
+            <span class="discount-badge">Save 20%</span>
+          </div>
+        </div>
+
+        <div class="pricing-grid reveal-stagger">
+          <!-- Plan 1: Free -->
+          <article class="pricing-card">
+            <div class="plan-header">
+              <h3>Free</h3>
+              <p>For individuals organizing study tasks.</p>
+              <div class="pricing-price-row">
+                <span class="price-symbol">$</span>
+                <span class="pricing-val" data-monthly="0" data-yearly="0">0</span>
+                <span class="pricing-period">/ month</span>
+              </div>
+            </div>
+            <div class="plan-divider"></div>
+            <ul class="pricing-features-list">
+              <li class="pricing-feat-item"><span class="pricing-feat-icon">✓</span> 10 Active Study Tasks</li>
+              <li class="pricing-feat-item"><span class="pricing-feat-icon">✓</span> Standard 25-Min Timers</li>
+              <li class="pricing-feat-item"><span class="pricing-feat-icon">✓</span> Daily Focus Analytics</li>
+              <li class="pricing-feat-item disabled"><span class="pricing-feat-icon">✗</span> Custom study alarms</li>
+              <li class="pricing-feat-item disabled"><span class="pricing-feat-icon">✗</span> Multi-device cloud sync</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline pricing-btn">Get Started</a>
+          </article>
+
+          <!-- Plan 2: Plus (Highlighted) -->
+          <article class="pricing-card premium-tier">
+            <div class="popular-tag">RECOMMENDED</div>
+            <div class="plan-header">
+              <h3>Plus</h3>
+              <p>A power workspace for serious students.</p>
+              <div class="pricing-price-row">
+                <span class="price-symbol">$</span>
+                <span class="pricing-val" data-monthly="8.00" data-yearly="6.40">8.00</span>
+                <span class="pricing-period">/ month</span>
+              </div>
+            </div>
+            <div class="plan-divider"></div>
+            <ul class="pricing-features-list">
+              <li class="pricing-feat-item"><span class="pricing-feat-icon">✓</span> Unlimited Active Study Tasks</li>
+              <li class="pricing-feat-item"><span class="pricing-feat-icon">✓</span> Custom Interval Timers</li>
+              <li class="pricing-feat-item"><span class="pricing-feat-icon">✓</span> Full History &amp; Monthly Reports</li>
+              <li class="pricing-feat-item"><span class="pricing-feat-icon">✓</span> Custom focus ambient sounds</li>
+              <li class="pricing-feat-item"><span class="pricing-feat-icon">✓</span> Multi-device cloud backup</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary pricing-btn">Try Plus Free</a>
+          </article>
+
+          <!-- Plan 3: Business -->
+          <article class="pricing-card">
+            <div class="plan-header">
+              <h3>Business</h3>
+              <p>For study groups, classes, and teams.</p>
+              <div class="pricing-price-row">
+                <span class="price-symbol">$</span>
+                <span class="pricing-val" data-monthly="15.00" data-yearly="12.00">15.00</span>
+                <span class="pricing-period">/ user / mo</span>
+              </div>
+            </div>
+            <div class="plan-divider"></div>
+            <ul class="pricing-features-list">
+              <li class="pricing-feat-item"><span class="pricing-feat-icon">✓</span> Everything in Plus</li>
+              <li class="pricing-feat-item"><span class="pricing-feat-icon">✓</span> Shared focus rooms &amp; chats</li>
+              <li class="pricing-feat-item"><span class="pricing-feat-icon">✓</span> Group streaks &amp; leaderboards</li>
+              <li class="pricing-feat-item"><span class="pricing-feat-icon">✓</span> Team analytics report cards</li>
+              <li class="pricing-feat-item"><span class="pricing-feat-icon">✓</span> Dedicated workspace channels</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline pricing-btn">Start Business Trial</a>
+          </article>
+        </div>
+
+        <!-- Detailed Feature Comparison Table -->
+        <div class="comparison-table-wrapper reveal">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>Feature Comparison</th>
+                <th>Free</th>
+                <th>Plus</th>
+                <th>Business</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Active study tasks</td>
+                <td>Up to 10</td>
+                <td>Unlimited</td>
+                <td>Unlimited</td>
+              </tr>
+              <tr>
+                <td>Focus timer logs</td>
+                <td>Basic</td>
+                <td>Custom Intervals</td>
+                <td>Custom Intervals</td>
+              </tr>
+              <tr>
+                <td>History backups</td>
+                <td>Local (Browser)</td>
+                <td>Cloud Sync</td>
+                <td>Cloud Sync</td>
+              </tr>
+              <tr>
+                <td>Analytics breakdowns</td>
+                <td>Daily only</td>
+                <td>Full reports</td>
+                <td>Team dashboards</td>
+              </tr>
+              <tr>
+                <td>Ambient soundscapes</td>
+                <td>—</td>
+                <td>Included</td>
+                <td>Included</td>
+              </tr>
+              <tr>
+                <td>Shared workspaces</td>
+                <td>—</td>
+                <td>—</td>
+                <td>Included</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FAQ Accordion Section -->
+    <section id="faq" class="section-padding faq-section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-pill">QUESTIONS</span>
+          <h2 id="faq-title" class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Got questions about FocusFlow? We've compiled direct answers below.</p>
+        </div>
+        
+        <div class="faq-container reveal">
+          <!-- FAQ 1 -->
+          <article class="faq-item">
+            <button class="faq-header" aria-expanded="false" aria-controls="faq1-content">
+              <span>Is FocusFlow really free to use?</span>
+              <svg class="faq-arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div id="faq1-content" class="faq-body" aria-hidden="true">
+              <div class="faq-content">
+                Yes, our Free plan is 100% free forever and includes all essentials to track study tasks and run Pomodoro timers. The Plus plan adds offline backup, custom soundscapes, and monthly history graphs.
+              </div>
+            </div>
+          </article>
+ 
+          <!-- FAQ 2 -->
+          <article class="faq-item">
+            <button class="faq-header" aria-expanded="false" aria-controls="faq2-content">
+              <span>Can I customize the timer intervals?</span>
+              <svg class="faq-arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div id="faq2-content" class="faq-body" aria-hidden="true">
+              <div class="faq-content">
+                With the Free plan, you can run the standard 25-minute study / 5-minute break Pomodoro intervals. Upgrading to Plus lets you fully customize study blocks and break durations.
+              </div>
+            </div>
+          </article>
+ 
+          <!-- FAQ 3 -->
+          <article class="faq-item">
+            <button class="faq-header" aria-expanded="false" aria-controls="faq3-content">
+              <span>Does FocusFlow work offline?</span>
+              <svg class="faq-arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div id="faq3-content" class="faq-body" aria-hidden="true">
+              <div class="faq-content">
+                Yes! FocusFlow saves your tasks and timer history locally in your web browser. You can fully plan tasks and track study blocks even if you lose internet connection.
+              </div>
+            </div>
+          </article>
+
+          <!-- FAQ 4 -->
+          <article class="faq-item">
+            <button class="faq-header" aria-expanded="false" aria-controls="faq4-content">
+              <span>Can I export my analytics and data?</span>
+              <svg class="faq-arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div id="faq4-content" class="faq-body" aria-hidden="true">
+              <div class="faq-content">
+                Absolutely. With both the Plus and Business plans, you can export your history files as JSON or CSV spreadsheets at any time, allowing you to back up or run custom analyses on your productivity.
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Contact Early Access Form Section -->
+    <section id="contact" class="section-padding contact-section" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-pill">EARLY BETA</span>
+          <h2 id="contact-title" class="section-title">Join our early student trials</h2>
+          <p class="section-subtitle">Submit details below to claim one of our 100 free beta spaces. We open batches weekly.</p>
+        </div>
+        
+        <div class="contact-form-card reveal">
+          <form id="flow-contact-form" class="contact-form" action="#" method="POST" novalidate>
+            <div class="form-group">
+              <label for="form-name">Full Name</label>
+              <input type="text" id="form-name" name="name" required placeholder="Ryan K." class="form-input">
+              <span class="error-msg" id="name-error" aria-live="polite"></span>
+            </div>
+            
+            <div class="form-group">
+              <label for="form-email">Email Address</label>
+              <input type="email" id="form-email" name="email" required placeholder="ryan@university.edu" class="form-input">
+              <span class="error-msg" id="email-error" aria-live="polite"></span>
+            </div>
+            
+            <div class="form-group">
+              <label for="form-message">Why do you want early access?</label>
+              <textarea id="form-message" name="message" required placeholder="Tell us how FocusFlow can help you..." rows="3" class="form-input"></textarea>
+              <span class="error-msg" id="message-error" aria-live="polite"></span>
+            </div>
+            
+            <button type="submit" class="btn btn-primary btn-submit">Submit Early Access Request</button>
+          </form>
+
+          <!-- Success Indicator Box -->
+          <div id="flow-success-card" class="success-card" aria-live="polite" style="display: none;">
+            <div class="success-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <div class="success-text">
+              <h3>Early Access Request Saved!</h3>
+              <p>Thank you for your interest. We will contact you via email as soon as the student beta test slot opens.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Newsletter CTA Section (Subtle gradient permitted here) -->
+    <section class="newsletter-section">
+      <div class="container newsletter-box reveal">
+        <div class="newsletter-content">
+          <h2>Stay updated on focus guides</h2>
+          <p>Get bi-weekly research summaries on human psychology, time allocation, and habit loops. Distraction-free, straight to your inbox.</p>
+        </div>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed to FocusFlow Newsletter!');">
+          <input type="email" class="form-input newsletter-input" placeholder="Enter your email" required aria-label="Email address for newsletter">
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container footer-grid-container">
+      <div class="footer-brand-col">
+        <a href="#hero" class="logo" aria-label="FocusFlow Home">
+          <div class="notion-logo-box">F</div>
+          <span>Focus<span class="logo-accent">Flow</span></span>
+        </a>
+        <p class="brand-tagline">Your tasks, calendar, &amp; focus. Together.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Twitter">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#showcase">Showcase</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#demo">Live Demo</a>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Resources</h4>
+        <a href="#faq">FAQ</a>
+        <a href="#">Guides</a>
+        <a href="#">Help Center</a>
+        <a href="#">Security</a>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Company</h4>
+        <a href="#">About Us</a>
+        <a href="#">Careers</a>
+        <a href="#">Blog</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p class="copyright">&copy; 2026 FocusFlow App. All rights reserved. Built for placement evaluation portfolios. This project is an original SaaS landing page created for educational purposes and inspired by modern product websites such as Stripe, Linear and Notion.</p>
+    </div>
+  </footer>
+
+  <!-- Unified Script -->
+  <script src="script.js"></script>
+</body>
+</html>
